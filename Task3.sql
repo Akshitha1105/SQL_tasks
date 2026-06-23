@@ -1,0 +1,10 @@
+alter table Employee modify column salary int default '00';
+insert into Employee values('1','abcd','sales',23000,'abcd@gog.com');
+insert into Employee values('2','xdcfvgbh','market',45672,'sdfgh@gog.com'),('3','dfgh','NULL',456789,'fghj@gog.com');
+insert into Employee values('4','ertr','sales',3456789,'fvbnm,'),('5','edrthj','it',34564,'fghfd'),('6','redcvbnmjuy','it',987654,'xdcfvbnm'),('7','akshithA','AIML',455677,'askhitha'),('8','jofwjk','aiml',23456,'iytfrf'),('9','xdcfvgbhnm','it',76543,'dcfvgbh');
+insert into Employee value('11','dfcvgbn','it',45678,'jgfdew');
+set sql_safe_updates=0;
+update Employee set salary=10000 where department='market';
+update Employee set department=NULL where emp_id=3;
+delete from Employee where department is NULL;
+select * from employee;
